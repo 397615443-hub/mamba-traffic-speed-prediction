@@ -4,7 +4,7 @@
 
 ## 环境与数据
 
-- 实验环境：Windows、Python 3.13.5、PyTorch 2.8.0+cpu。也可使用相同版本的 Linux CPU 构建。
+- 实验环境：Windows、Python 3.13.5、PyTorch 2.8.0+cpu。
 - 在 [TorchSpatiotemporal/ProcessedDatasets](https://github.com/TorchSpatiotemporal/ProcessedDatasets/releases/tag/v1.0.0) 获取 `traffic` 归档中的 `metr_la.h5`，放到 `data/`。基准源见 [DCRNN](https://github.com/liyaguang/DCRNN)。本项目不分发数据。
 - 预期 SHA-256：`e00a068ca5ec0abcf225b5a044bf962cc1c32c4fef31bad8187c04f342ef0990`。在 Windows 如 PyTables 无法打开含中文的路径，请将数据复制到只含 ASCII 字符的相对路径，例如 `data/metr_la.h5`。
 
