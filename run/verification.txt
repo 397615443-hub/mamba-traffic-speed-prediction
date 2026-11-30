@@ -1,0 +1,4 @@
+persistence 12 step MAE/RMSE and target counts verified
+linear 12 step MAE/RMSE and target counts verified
+speed 12 step MAE/RMSE and target counts verified
+calendar 12 step MAE/RMSE and target counts verified
